@@ -1,0 +1,11 @@
+D:\kpp\lab5_dod23\bin\Debug\lab5_dod23.exe.config
+D:\kpp\lab5_dod23\bin\Debug\lab5_dod23.exe
+D:\kpp\lab5_dod23\bin\Debug\lab5_dod23.pdb
+D:\kpp\lab5_dod23\obj\Debug\lab5_dod23.csproj.AssemblyReference.cache
+D:\kpp\lab5_dod23\obj\Debug\lab5_dod23.Form1.resources
+D:\kpp\lab5_dod23\obj\Debug\lab5_dod23.Properties.Resources.resources
+D:\kpp\lab5_dod23\obj\Debug\lab5_dod23.csproj.GenerateResource.cache
+D:\kpp\lab5_dod23\obj\Debug\lab5_dod23.csproj.CoreCompileInputs.cache
+D:\kpp\lab5_dod23\obj\Debug\lab5_dod23.exe
+D:\kpp\lab5_dod23\obj\Debug\lab5_dod23.pdb
+D:\kpp\lab5_dod23\obj\Debug\lab5_dod23.exe.config
